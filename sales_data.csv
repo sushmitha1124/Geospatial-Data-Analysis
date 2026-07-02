@@ -1,0 +1,11 @@
+Region,Latitude,Longitude,Sales,Demand,StorePresence
+Hyderabad,17.3850,78.4867,50000,High,Yes
+Vijayawada,16.5062,80.6480,70000,High,No
+Visakhapatnam,17.6868,83.2185,65000,High,Yes
+Guntur,16.3067,80.4365,55000,Medium,No
+Warangal,17.9784,79.5941,40000,Medium,No
+Tirupati,13.6288,79.4192,35000,Low,Yes
+Kurnool,15.8281,78.0373,60000,High,No
+Nellore,14.4426,79.9865,30000,Low,Yes
+Rajahmundry,17.0005,81.8040,58000,High,No
+Kadapa,14.4673,78.8242,45000,Medium,No
